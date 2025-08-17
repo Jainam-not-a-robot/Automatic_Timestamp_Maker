@@ -1,0 +1,12 @@
+[project]
+name = "yt-timestamp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.99.9",
+    "openai-whisper>=20250625",
+    "torch>=2.8.0",
+    "yt-dlp>=2025.8.11",
+]
